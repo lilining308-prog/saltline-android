@@ -1,0 +1,7 @@
+/_*
+*.log
+build/
+.gradle/
+local.properties
+*.jks
+.wrangler/
